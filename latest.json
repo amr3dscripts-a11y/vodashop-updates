@@ -1,0 +1,4 @@
+{
+  "vodashop":   {"versionCode": 38,  "versionName": "1.9.3",  "url": "https://github.com/amr3dscripts-a11y/vodashop-updates/releases/download/android-v38-3/vodashop-1.9.3-vc38.apk", "sha256": "3259c59ecc167e9811176e622b9adf7601a03f70f8a881681225fa3ec9490032", "size": 11547942, "notes": "vodashop 1.9.3 (vc38) + Price Check 1.0.2 (vc3)\n"},
+  "pricecheck": {"versionCode": 3, "versionName": "1.0.2", "url": "https://github.com/amr3dscripts-a11y/vodashop-updates/releases/download/android-v38-3/pricecheck-1.0.2-vc3.apk", "sha256": "78e8dd54fe3159e7370bb40b5d4799e81a51fc42a0514277134953ee0d2d8e2e", "size": 9041891, "notes": "vodashop 1.9.3 (vc38) + Price Check 1.0.2 (vc3)\n"}
+}
